@@ -1,20 +1,20 @@
-TC_INV1 17 20.0 600 C Invalid Input
-TC_INV2 66 20.0 600 C Invalid Input
-TC_INV3 30 4.9 600 C Invalid Input
-TC_INV4 30 500.1 600 C Invalid Input
-TC_INV5 30 20.0 299 C Invalid Input
-TC_INV6 30 20.0 851 C Invalid Input
-TC_INV7 30 20.0 600 X Invalid Input
-TC_R1_1 30 10.0 300 C REJECT
-TC_R1_2 30 10.0 500 C REJECT
-TC_R1_3 30 20.0 400 F REJECT
-TC_R2_1 30 5.0 501 C REJECT
-TC_R2_2 30 14.9 700 F REJECT
-TC_R3_1 30 10.0 701 F REJECT
-TC_R3_2 30 10.0 850 F REJECT
-TC_R4_1 30 5.0 701 C MANUAL REVIEW
-TC_R4_2 30 14.9 850 C MANUAL REVIEW
-TC_R5_1 18 15.0 501 C APPROVE
-TC_R5_2 65 500.0 850 C APPROVE
-TC_R6_1 30 15.0 700 F MANUAL REVIEW
-TC_R6_2 30 100.0 701 F MANUAL REVIEW
+TC01    17     20.0      600             C             Invalid Input
+TC02    66     20.0      600             C             Invalid Input
+TC03    30     4.9       600             C             Invalid Input
+TC04    30     500.1     600             C             Invalid Input
+TC05    30     20.0      299             C             Invalid Input
+TC06    30     20.0      851             C             Invalid Input
+TC07    30     20.0      600             X             Invalid Input
+TC08    30     10.0      300             C             REJECT
+TC09    30     10.0      500             C             REJECT
+TC10    30     20.0      400             F             REJECT
+TC11    30     5.0       501             C             REJECT
+TC12    30     14.9      700             F             REJECT
+TC13    30     10.0      701             F             REJECT
+TC14    30     10.0      850             F             REJECT
+TC15    30     5.0       701             C             MANUAL REVIEW
+TC16    30     14.9      850             C             MANUAL REVIEW
+TC17    18     15.0      501             C             APPROVE
+TC18    65     500.0     850             C             APPROVE
+TC19    30     15.0      700             F             MANUAL REVIEW
+TC20    30     100.0     701             F             MANUAL REVIEW

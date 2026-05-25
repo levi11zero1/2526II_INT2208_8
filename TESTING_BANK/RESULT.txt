@@ -1,0 +1,24 @@
+STATUS    TEST_ID   EXPECTED            ACTUAL
+-------------------------------------------------------
+PASSED    TC01      Invalid Input       Invalid Input
+PASSED    TC02      Invalid Input       Invalid Input
+PASSED    TC03      Invalid Input       Invalid Input
+PASSED    TC04      Invalid Input       Invalid Input
+PASSED    TC05      Invalid Input       Invalid Input
+PASSED    TC06      Invalid Input       Invalid Input
+PASSED    TC07      Invalid Input       Invalid Input
+PASSED    TC08      REJECT              REJECT
+PASSED    TC09      REJECT              REJECT
+PASSED    TC10      REJECT              REJECT
+PASSED    TC11      REJECT              REJECT
+PASSED    TC12      REJECT              REJECT
+PASSED    TC13      REJECT              REJECT
+PASSED    TC14      REJECT              REJECT
+PASSED    TC15      MANUAL REVIEW       MANUAL REVIEW
+PASSED    TC16      MANUAL REVIEW       MANUAL REVIEW
+PASSED    TC17      APPROVE             APPROVE
+PASSED    TC18      APPROVE             APPROVE
+PASSED    TC19      MANUAL REVIEW       MANUAL REVIEW
+PASSED    TC20      MANUAL REVIEW       MANUAL REVIEW
+-------------------------------------------------------
+KET LUAN: DA PASSED 100% TEST

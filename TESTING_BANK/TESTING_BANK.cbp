@@ -32,7 +32,10 @@
 			<Add option="-Wall" />
 			<Add option="-fexceptions" />
 		</Compiler>
+		<Unit filename="INPUT.INP" />
+		<Unit filename="OUTPUT.OUT" />
 		<Unit filename="main.cpp" />
+		<Unit filename="test_cases.txt" />
 		<Extensions>
 			<lib_finder disable_auto="1" />
 		</Extensions>

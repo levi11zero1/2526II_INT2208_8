@@ -50,7 +50,7 @@ string logic_test(int age, double income, int credit_score, char employment) {
 
 int main(){
     freopen("test_cases.txt", "r", stdin);
-    freopen("OUTPUT.OUT", "w", stdout);
+    freopen("RESULT.txt", "w", stdout);
     ios_base::sync_with_stdio(0);
     cin.tie(0);
     cout.tie(0);
@@ -97,7 +97,7 @@ int main(){
 
     cout << string(55, '-') << "\n";
     if (all_passed) {
-        cout << "KET LUAN: CODE DA PASSED 100% TEST\n";
+        cout << "KET LUAN: DA PASSED 100% TEST\n";
     } else {
         cout << "KET LUAN: CO TEST CASE BI FAILED\n";
     }
