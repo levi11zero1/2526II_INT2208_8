@@ -1,0 +1,24 @@
+STATUS    TEST_ID   EXPECTED            ACTUAL
+-------------------------------------------------------
+PASSED    TC_INV1   Invalid Input       Invalid Input
+PASSED    TC_INV2   Invalid Input       Invalid Input
+PASSED    TC_INV3   Invalid Input       Invalid Input
+PASSED    TC_INV4   Invalid Input       Invalid Input
+PASSED    TC_INV5   Invalid Input       Invalid Input
+PASSED    TC_INV6   Invalid Input       Invalid Input
+PASSED    TC_INV7   Invalid Input       Invalid Input
+PASSED    TC_R1_1   REJECT              REJECT
+PASSED    TC_R1_2   REJECT              REJECT
+PASSED    TC_R1_3   REJECT              REJECT
+PASSED    TC_R2_1   REJECT              REJECT
+PASSED    TC_R2_2   REJECT              REJECT
+PASSED    TC_R3_1   REJECT              REJECT
+PASSED    TC_R3_2   REJECT              REJECT
+PASSED    TC_R4_1   MANUAL REVIEW       MANUAL REVIEW
+PASSED    TC_R4_2   MANUAL REVIEW       MANUAL REVIEW
+PASSED    TC_R5_1   APPROVE             APPROVE
+PASSED    TC_R5_2   APPROVE             APPROVE
+PASSED    TC_R6_1   MANUAL REVIEW       MANUAL REVIEW
+PASSED    TC_R6_2   MANUAL REVIEW       MANUAL REVIEW
+-------------------------------------------------------
+KET LUAN: CODE DA PASSED 100% TEST
