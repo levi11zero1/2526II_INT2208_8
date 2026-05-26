@@ -16,4 +16,4 @@ PASSED    TC13      Isosceles           Isosceles
 PASSED    TC14      Scalene             Scalene
 PASSED    TC15      Scalene             Scalene
 -------------------------------------------------------
-KET LUAN: CODE DA PASSED 100% KICH BAN KIEM THU!
+KET LUAN: CODE DA PASSED 100%

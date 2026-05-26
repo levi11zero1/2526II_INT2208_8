@@ -54,9 +54,9 @@ int main(){
 
     cout << string(55, '-') << "\n";
     if (all_passed) {
-        cout << "KET LUAN: CODE DA PASSED 100% KICH BAN KIEM THU!\n";
+        cout << "KET LUAN: CODE DA PASSED 100%\n";
     } else {
-        cout << "KET LUAN: CO TEST CASE BI FAILED!\n";
+        cout << "KET LUAN: CO TEST CASE BI FAILED\n";
     }
     return 0;
 }
