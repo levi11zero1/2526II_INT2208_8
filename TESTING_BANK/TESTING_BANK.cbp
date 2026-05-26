@@ -34,6 +34,7 @@
 		</Compiler>
 		<Unit filename="INPUT.INP" />
 		<Unit filename="OUTPUT.OUT" />
+		<Unit filename="RESULT.txt" />
 		<Unit filename="main.cpp" />
 		<Unit filename="test_cases.txt" />
 		<Extensions>

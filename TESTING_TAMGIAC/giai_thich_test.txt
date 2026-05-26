@@ -1,0 +1,16 @@
+TCID    a      b      c      expected_result    Kỹ thuật áp dụng
+TC01    0      50     50     Invalid_Input      BVA (Cạnh a < 1)
+TC02    101    50     50     Invalid_Input      BVA (Cạnh a > 100)
+TC03    50     0      50     Invalid_Input      BVA (Cạnh b < 1)
+TC04    50     101    50     Invalid_Input      BVA (Cạnh b > 100)
+TC05    50     50     0      Invalid_Input      BVA (Cạnh c < 1)
+TC06    50     50     101    Invalid_Input      BVA (Cạnh c > 100)
+TC07    10     20     50     Not_a_Triangle     Rule 1: Tổng 2 cạnh nhỏ hơn cạnh còn lại (10+20<50)
+TC08    1      2      3      Not_a_Triangle     Rule 1: Chạm biên bất đẳng thức (1+2=3) + Biên dưới a=1
+TC09    50     50     50     Equilateral        Rule 2: Tam giác đều 
+TC10    100    100    100    Equilateral        Rule 2: Tam giác đều 
+TC11    50     50     40     Isosceles          Rule 3: Cân tại đỉnh c (a = b)
+TC12    40     50     50     Isosceles          Rule 4: Cân tại đỉnh a (b = c)
+TC13    50     40     50     Isosceles          Rule 5: Cân tại đỉnh b (a = c)
+TC14    3      4      5      Scalene            Rule 6: Tam giác thường (3 cạnh khác nhau)
+TC15    98     99     100    Scalene            Rule 6: Tam giác thường áp sát biên trên 100

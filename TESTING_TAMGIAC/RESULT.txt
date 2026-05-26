@@ -1,0 +1,19 @@
+STATUS    TCID      EXPECTED            ACTUAL
+-------------------------------------------------------
+PASSED    TC01      Invalid_Input       Invalid_Input
+PASSED    TC02      Invalid_Input       Invalid_Input
+PASSED    TC03      Invalid_Input       Invalid_Input
+PASSED    TC04      Invalid_Input       Invalid_Input
+PASSED    TC05      Invalid_Input       Invalid_Input
+PASSED    TC06      Invalid_Input       Invalid_Input
+PASSED    TC07      Not_a_Triangle      Not_a_Triangle
+PASSED    TC08      Not_a_Triangle      Not_a_Triangle
+PASSED    TC09      Equilateral         Equilateral
+PASSED    TC10      Equilateral         Equilateral
+PASSED    TC11      Isosceles           Isosceles
+PASSED    TC12      Isosceles           Isosceles
+PASSED    TC13      Isosceles           Isosceles
+PASSED    TC14      Scalene             Scalene
+PASSED    TC15      Scalene             Scalene
+-------------------------------------------------------
+KET LUAN: CODE DA PASSED 100% KICH BAN KIEM THU!

@@ -1,0 +1,15 @@
+TC01 0 50 50 Invalid_Input
+TC02 101 50 50 Invalid_Input
+TC03 50 0 50 Invalid_Input
+TC04 50 101 50 Invalid_Input
+TC05 50 50 0 Invalid_Input
+TC06 50 50 101 Invalid_Input
+TC07 10 20 50 Not_a_Triangle
+TC08 1 2 3 Not_a_Triangle
+TC09 50 50 50 Equilateral
+TC10 100 100 100 Equilateral
+TC11 50 50 40 Isosceles
+TC12 40 50 50 Isosceles
+TC13 50 40 50 Isosceles
+TC14 3 4 5 Scalene
+TC15 98 99 100 Scalene
